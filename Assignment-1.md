@@ -13,11 +13,12 @@ Using the random walker as a model, develop a program that experiments with moti
 * Try implement the random walk known as [a Levy Flight](http://en.wikipedia.org/wiki/L%C3%A9vy_flight).
 * Create an array of `Walker` objects. Try adding a new object when you click the mouse.
 * Use the random walker as a template to simulate some real-world "natural" motion. Can you develop a set of rules for simulating that behavior? Ideas: nervous fly, hopping bunny, slithering snake, etc.  Consider the challenge of using minimal visual design, i.e. black and white primitive shapes.  Can you give your "being" a personality?  Can it express emotions -- happiness, sadness, fear?  
-* Another way of thinking about the assignment is to apply the rules of motion to another medium of expression: sound, color, number, scale...
-    * Walk through RGB or HSB space (as opposed to XYZ)
-    * Walk through Pan, Amplitude, Pitch (as opposed to XYZ)
-    * Plot an "orchestra" of instruments on an XY plane and move a melody through it like: [Rite of Spring](https://www.youtube.com/watch?v=lWotpIy0uTg) or [Bolero](https://www.youtube.com/watch?v=KK23BhEQVyU)
-    * Create a constantly morphing creature shape using `createShape()` and `vertex()`. Play with how you change the number of vertices, anchor points.
+
+Another way of thinking about the assignment is to apply the rules of motion to another medium of expression: sound, color, number, scale...
+* Walk through RGB or HSB space (as opposed to XYZ)
+* Walk through Pan, Amplitude, Pitch (as opposed to XYZ)
+* Plot an "orchestra" of instruments on an XY plane and move a melody through it like: [Rite of Spring](https://www.youtube.com/watch?v=lWotpIy0uTg) or [Bolero](https://www.youtube.com/watch?v=KK23BhEQVyU)
+* Create a constantly morphing creature shape using `createShape()` and `vertex()`. Play with how you change the number of vertices, anchor points.
 
 ## Instructions
 * Document your work on the web with a short blog post.
