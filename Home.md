@@ -1,4 +1,4 @@
-# Assignments
+## Assignments
 * [Assignment 1](Assignment-1)
 * [Assignment 2](Assignment-2)
 * [Assignment 3](Assignment-3)
@@ -10,6 +10,6 @@
 * [User Testing](User-Testing)
 * [Final Project Documentation](Final-Projects)
 
-# Other
+## Other
 * [Web Editor Example Links](Web-Editor-Examples)
 * [Related and Past Projects](Related-and-Past-Projects)
