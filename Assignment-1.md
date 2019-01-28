@@ -2,7 +2,7 @@
 1. Review [week 1 materials](https://github.com/shiffman/NOC-S19/tree/master/week01-intro)
 1. Sign up for the [class mailing list](TBD)
 
-## Assignment
+## Assignment - The Random Walk
 Using the random walker as a model, develop a program that experiments with motion. Some ideas we talked about in class (and more).
 * Use a random walker to "paint" colors.
 * Try a walk in 3D, for example: [http://en.wikipedia.org/wiki/Quantum_Cloud](http://en.wikipedia.org/wiki/Quantum_Cloud).
