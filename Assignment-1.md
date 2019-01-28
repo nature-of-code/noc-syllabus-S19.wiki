@@ -5,7 +5,7 @@
 ## Assignment - The Random Walk
 Using the random walker as a model, develop a program that experiments with motion. Some ideas we talked about in class (and more).
 * Use a random walker to "paint" colors.
-* Try a walk in 3D, for example: [http://en.wikipedia.org/wiki/Quantum_Cloud](http://en.wikipedia.org/wiki/Quantum_Cloud).
+* Try a walk in 3D, see [Quantum Cloud](http://en.wikipedia.org/wiki/Quantum_Cloud) for an example.
 * Create a random walker with dynamic probabilities. For example, can you give it a 50% chance of moving in the direction of the mouse?
 * Try using `p5.Vector` or `PVector` to create a random "velocity" for the walker. What happens if you vary the length of each step in addition to the direction?
 * Gaussian random walk is defined as one in which the step size (how far the object moves in a given direction) is generated with a normal distribution. Implement this variation of our random walk.
