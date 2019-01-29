@@ -45,6 +45,6 @@
 * [Evolving Shepherd](https://docs.google.com/presentation/d/1QnbdUpHI7JCKCkN1pNALN_lqlmduCtWqKFxzuUoz1Qg/edit#slide=id.g3990f02432_0_21) by Aidan Nelson (NOC 2018)
 * [Flappy Learning](https://github.com/xviniette/FlappyLearning) by @xviniette
 * [Asteroids Learning](https://github.com/xviniette/AsteroidsLearning) by @xviniette
-* [steering agent with p5.js](https://github.com/lazoviccorp/aijs2/tree/gh-pages) by @lazoviccorp
+* [steering agent with p5.js](https://filiplazovic.github.io/aijs2/), [code](https://github.com/lazoviccorp/aijs2/tree/gh-pages) by @filiplazovic
 * [Snake NeuroEvolution](https://github.com/emgoz/Neural-network-snake) by @emgoz, [video demo](https://www.youtube.com/watch?v=BBLJFYr7zB8&t=0s)
 * [NeuroEvolution playing Super Mario](https://www.youtube.com/watch?v=qv6UVOQ0F44)
