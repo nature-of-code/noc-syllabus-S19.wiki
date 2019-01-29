@@ -36,5 +36,6 @@
 * Belly Full of Eels by Molly Schwartz NOC 2010 -- can't find the link!
 
 ## Genetic Algorithms
+* [Drawing Machine](http://www.yeonheelee.com/week12-final-project/) by Yeonhee Lee (NOC 2018)
 
 ## Neural Networks
