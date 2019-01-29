@@ -42,4 +42,4 @@
 ## Neural Networks
 
 ## NeuroEvolution
-* [Evolving Sheep Dogs](https://docs.google.com/presentation/d/1QnbdUpHI7JCKCkN1pNALN_lqlmduCtWqKFxzuUoz1Qg/edit#slide=id.g3990f02432_0_21) by Aidan Nelson (NOC 2018)
+* [Evolving Shepherd](https://docs.google.com/presentation/d/1QnbdUpHI7JCKCkN1pNALN_lqlmduCtWqKFxzuUoz1Qg/edit#slide=id.g3990f02432_0_21) by Aidan Nelson (NOC 2018)
