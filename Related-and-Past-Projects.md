@@ -27,6 +27,7 @@
 * [Jellies by Cedric Kieffer and Ricardo Sanchez](https://vimeo.com/9090403)
 * [Up by Ji Hyun Lee](http://itp.nyu.edu/~jhl589/myblog/portfolio/up/)
 * [NeoGeo Marina Zurkow Daniel Shiffman](https://vimeo.com/37383446)
+* [Plop](https://jessesimpson.tumblr.com/post/173531418759/plop-final-documentation) - Jesse Simpson (NOC 2018)
 
 ## Steering (Autonomous Agents, Complexity)
 * [Math Tank by Katie Adee NOC 2013](https://vimeo.com/84902450)
