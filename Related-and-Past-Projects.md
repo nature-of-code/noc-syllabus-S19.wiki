@@ -16,9 +16,8 @@
 ## Particle Systems
 * [Camille Utterback's work](http://camilleutterback.com/) (could really fit under multiple categories here)
 * [PixelPyros](http://seb.ly/work/pixelpyros/)
-* [Genesis Effect from Star TreK II: Wrath of Khan](http://www.youtube.com/watch?v=QXbWCrzWJo4)
-* ["Particle Systems—A Technique for Modeling a Class of Fuzzy Objects." William T. Reeves](http://dl.acm.org/citation.cfm?id=357320)
-* [TRON Fireworks, Josh Nimoy + GMunk](http://work.gmunk.com/TRON-Fireworks)
+* [Genesis Effect from Star TreK II: Wrath of Khan](http://www.youtube.com/watch?v=QXbWCrzWJo4) (["Particle Systems—A Technique for Modeling a Class of Fuzzy Objects." William T. Reeves](http://dl.acm.org/citation.cfm?id=357320))
+* [TRON Fireworks, JT Nimoy + GMunk](http://work.gmunk.com/TRON-Fireworks)
 * [Particle Dreams by Karl Sims](http://www.karlsims.com/particle-dreams.html)
 * [Scrollables by Filippo Vanucci NOC 2010](https://vimeo.com/11482851)
 * [AV's Particle Equalizer NOC 2015](https://www.kimsehyun.kr/#035)
