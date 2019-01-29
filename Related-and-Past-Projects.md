@@ -40,3 +40,6 @@
 * [Drawing Machine](http://www.yeonheelee.com/week12-final-project/) by Yeonhee Lee (NOC 2018)
 
 ## Neural Networks
+
+## NeuroEvolution
+* [Evolving Sheep Dogs](https://docs.google.com/presentation/d/1QnbdUpHI7JCKCkN1pNALN_lqlmduCtWqKFxzuUoz1Qg/edit#slide=id.g3990f02432_0_21) by Aidan Nelson (NOC 2018)
