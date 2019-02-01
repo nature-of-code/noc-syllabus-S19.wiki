@@ -32,3 +32,4 @@ Another way of thinking about the assignment is to apply the rules of motion to 
 
 ### Post your work
 * Name -- [blog](blog url), [code](code url)
+* Eva Philips -- [blog](https://www.evaphilips.com/nature-of-code/2019/2/1/week-1-random-walk-amp-perlin-noise), [code](https://github.com/evapphilips/NatureOfCode/tree/master/week1)
