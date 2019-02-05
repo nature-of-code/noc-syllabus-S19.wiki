@@ -43,4 +43,9 @@ Another way of thinking about the assignment is to apply the rules of motion to 
 * Yunze Shi -- [blog](https://wp.nyu.edu/yunze/2019/02/04/nature-of-code-1-random-walker/) | [code](https://editor.p5js.org/Yunze/sketches/fvip_9YEc)
 * Rui An -- [blog](https://wp.nyu.edu/ra2901/2019/02/05/week1-impermanence-%E6%97%A0%E5%B8%B8/) | [code](https://github.com/frankshammer42/-)
 * Casey Conchinha -- [blog](https://wp.nyu.edu/cconch/2019/02/05/noc-week-1-random-walk/) | [code](https://github.com/kcconch/Nature-of-Code/tree/master/chp0-intro-01-randomwalk-traditional)
+* Itay -- [github](https://github.com/itayniv/leaves-random-walk) | [live-demo](https://leaves-random-walk.herokuapp.com/)
+
+
+
+
 
