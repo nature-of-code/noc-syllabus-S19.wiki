@@ -40,3 +40,4 @@ Another way of thinking about the assignment is to apply the rules of motion to 
 * Jasper Wang -- [blog](https://medium.com/rui-wang/week-1-random-walk-perlin-noise-9d2e0096c9a4), [code](https://github.com/soryone1/The-nature-of-code)
 * Xiaotong -- [blog](http://xiaotong.hosting.nyu.edu/the-nature-of-code/tnof-week1-random-walker/), [code](https://github.com/xiaotongMaxm/NatureofCode)
 * Joey Lee -- [blog](https://github.com/sketchdujour/001-a-random-walk) | [code](https://editor.p5js.org/joeyklee/sketches/mFGbou0br)
+* Yunze Shi -- [blog](https://wp.nyu.edu/yunze/2019/02/04/nature-of-code-1-random-walker/) | [code](https://editor.p5js.org/Yunze/sketches/fvip_9YEc)
