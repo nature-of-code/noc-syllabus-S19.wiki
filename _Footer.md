@@ -1,0 +1,1 @@
+Xiaotong -- [blog](http://xiaotong.hosting.nyu.edu/the-nature-of-code/tnof-week1-random-walker/), [code](https://github.com/xiaotongMaxm/NatureofCode)
