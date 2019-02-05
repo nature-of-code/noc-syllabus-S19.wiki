@@ -38,3 +38,4 @@ Another way of thinking about the assignment is to apply the rules of motion to 
 * Billy B -- [blog](https://billybennett.tv/nature-of-code/), [code](https://editor.p5js.org/billythemusical/sketches/OlAug5oG5)
 * Aaron Moreno -- [blog](https://aaronilai58052134.wordpress.com/2019/02/05/nature-of-code-week-1-random-walker/), [code](https://editor.p5js.org/aaronilai/full/ByvdhTROm)
 * Jasper Wang -- [blog](https://medium.com/rui-wang/week-1-random-walk-perlin-noise-9d2e0096c9a4), [code](https://github.com/soryone1/The-nature-of-code)
+* Xiaotong -- [blog](http://xiaotong.hosting.nyu.edu/the-nature-of-code/tnof-week1-random-walker/), [code](https://github.com/xiaotongMaxm/NatureofCode)
