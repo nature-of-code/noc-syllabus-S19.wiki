@@ -33,6 +33,6 @@
 * Name -- [blog](blog url), [code](code url)
 * Casey Conchinha -- [blog](https://wp.nyu.edu/cconch/2019/02/12/noc-week-2-forces-vectors/), [code](https://github.com/kcconch/Nature-of-Code/blob/master/chp01-vectors-02-bouncingball-vectors/src/ofApp.cpp)
 * Jasper Wang -- [blog](https://medium.com/rui-wang/week-2-vector-and-force-af53d073c605), [code](https://github.com/soryone1/The-nature-of-code)
-* Billy B -- [blog](https://billybennett.tv/nature-of-code/), [code](https://editor.p5js.org/billythemusical/sketches/OlAug5oG5)
+* Billy B -- [blog](https://billybennett.tv/nature-of-code/), [code](https://editor.p5js.org/billythemusical/sketches/dqpkDb0l0)
 * Ayal -- [blog](http://www.ayalrosenberg.com/2019/02/12/heliforces/)
 
