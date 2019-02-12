@@ -38,5 +38,6 @@
 * Rui An -- [blog](https://wp.nyu.edu/ra2901/2019/02/12/week2-sprint-connected-organism/), [code](https://github.com/frankshammer42/blob_sketch_v0_modified)
 * Yunze Shi -- [blog](http://wp.nyu.edu/yunze/2019/02/12/nature-of-code-2-force/), [code](https://editor.p5js.org/Yunze/sketches/1tic4Deio)
 * Keunjung Bae --[blog](http://www.keunjungbae.com/2019/02/12/week-02/), [code](https://editor.p5js.org/katebae01/sketches/EYupN7CrQ)
+* Aaron Moreno Ayala --[blog](https://aaronilai58052134.wordpress.com/2019/02/12/noc-week-3/), [code](https://editor.p5js.org/aaronilai/full/z4hr9Jgwf)
 
 
