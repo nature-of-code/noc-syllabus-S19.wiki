@@ -25,6 +25,8 @@
 ### Questions
 * Equilibrium force? What's the quickest way? -- Ayal
    * an answer will appear here
+* Using PoseNet, I am able to extract the nose's X value in [this sketch](https://editor.p5js.org/billythemusical/sketches/WJawNU4HM), adapted from the [ml5 example](https://ml5js.org/docs/posenet-webcam), BUT I can't get that X value into [my sketch](https://editor.p5js.org/billythemusical/sketches/fNL6MbfTt) and use it as a force on my Bubble objects :-1:... Can you help me over the edge?!
+
 
 ### Post your work
 * Name -- [blog](blog url), [code](code url)
