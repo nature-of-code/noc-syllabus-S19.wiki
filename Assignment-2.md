@@ -36,4 +36,7 @@
 * Billy B -- [blog](https://billybennett.tv/nature-of-code/), [code](https://editor.p5js.org/billythemusical/sketches/dqpkDb0l0)
 * Ayal -- [blog](http://www.ayalrosenberg.com/2019/02/12/heliforces/)
 * Rui An -- [blog](https://wp.nyu.edu/ra2901/2019/02/12/week2-sprint-connected-organism/), [code](https://github.com/frankshammer42/blob_sketch_v0_modified)
+* Yunze Shi -- [blog](http://wp.nyu.edu/yunze/2019/02/12/nature-of-code-2-force/), [code](https://editor.p5js.org/Yunze/sketches/1tic4Deio)
+
+
 
