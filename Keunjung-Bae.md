@@ -1,1 +1,0 @@
-[blog](http://www.keunjungbae.com/2019/02/12/week-02/)[code](https://editor.p5js.org/katebae01/sketches/EYupN7CrQ)
