@@ -28,5 +28,5 @@
 
 ### Post your work
 * Name -- [blog](blog url), [code](code url)
-Casey Conchinha -- [blog](https://wp.nyu.edu/cconch/2019/02/12/noc-week-2-forces-vectors/), [code](https://github.com/kcconch/Nature-of-Code/blob/master/chp01-vectors-02-bouncingball-vectors/src/ofApp.cpp)
+* Casey Conchinha -- [blog](https://wp.nyu.edu/cconch/2019/02/12/noc-week-2-forces-vectors/), [code](https://github.com/kcconch/Nature-of-Code/blob/master/chp01-vectors-02-bouncingball-vectors/src/ofApp.cpp)
 
