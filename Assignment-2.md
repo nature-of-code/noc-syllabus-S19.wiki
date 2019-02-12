@@ -23,7 +23,7 @@
 * Add a question below!
 
 ### Questions
-* your question here -- your name (optional)
+* Equilibrium force? What's the quickest way? -- Ayal
    * an answer will appear here
 
 ### Post your work
