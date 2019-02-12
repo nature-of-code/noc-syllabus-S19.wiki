@@ -27,7 +27,7 @@
 * Perlin-noise wind? - Ayal
 * Using PoseNet, I am able to extract the nose's X value in [this sketch](https://editor.p5js.org/billythemusical/sketches/WJawNU4HM), adapted from the [ml5 example](https://ml5js.org/docs/posenet-webcam), BUT I can't get that X value into [my sketch](https://editor.p5js.org/billythemusical/sketches/ZilwkM0iH) and use it as a force on my Bubble objects :-1:... Can you help me over the edge?!
 * How do we get our sketches to display nicely in web page blocks (so we don't have to use gifs or vids, etc.)?
-* [FFT Example](https://musiclab.chromeexperiments.com/Spectrogram/)
+* [FFT Spectrogram Example](https://musiclab.chromeexperiments.com/Spectrogram/) - BB
 
 
 ### Post your work
