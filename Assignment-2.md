@@ -43,3 +43,4 @@
 * Xiaotong -- [blog](http://xiaotong.hosting.nyu.edu/the-nature-of-code/tnoc-week2-random-walker/), [code](https://github.com/xiaotongMaxm/NatureofCode)
 * Sachiko Nakajima -- [blog](http://sachikon.hosting.nyu.edu/itp/nature-of-code/class02-vector_force/), [code](https://editor.p5js.org/Sachiko-Nakajima/sketches/UPANNGusD)
 * Eva Philips -- [blog](https://www.evaphilips.com/nature-of-code/2019/2/7/week-2-vectors-amp-forces), [code](https://github.com/evapphilips/NatureOfCode/tree/master/week2)
+* Joey Lee -- [blog](https://github.com/sketchdujour/002-letterform-attractors), [visual](https://sketchdujour.github.io/002-letterform-attractors/)
