@@ -40,4 +40,4 @@
 * Keunjung Bae --[blog](http://www.keunjungbae.com/2019/02/12/week-02/), [code](https://editor.p5js.org/katebae01/sketches/EYupN7CrQ)
 * Aaron Moreno Ayala --[blog](https://aaronilai58052134.wordpress.com/2019/02/12/noc-week-3/), [code](https://editor.p5js.org/aaronilai/full/z4hr9Jgwf)
 * Xiaotong -- [blog](http://xiaotong.hosting.nyu.edu/the-nature-of-code/tnoc-week2-random-walker/), [code](https://github.com/xiaotongMaxm/NatureofCode)
-
+* Sachiko Nakajima -- [blog](http://sachikon.hosting.nyu.edu/itp/nature-of-code/class02-vector_force/), [code](https://editor.p5js.org/Sachiko-Nakajima/sketches/UPANNGusD)
