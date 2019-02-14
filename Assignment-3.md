@@ -2,16 +2,32 @@ For all of the ideas below, consider making a GIF "loop" of your sketch. In othe
 
 ![Looping GiF](https://github.com/golanlevin/LoopTemplates/raw/master/nickname_processing_loop.gif)
 
-For more inspiration, check out the work of [Saskia Freeke](http://sasj.tumblr.com/) and [beesandbombs](https://beesandbombs.tumblr.com/).
+For more inspiration, [read about the history of loops in art and cinema](https://github.com/golanlevin/lectures/tree/master/lecture_loops). Check out the work of [Saskia Freeke](http://sasj.tumblr.com/), [beesandbombs](https://beesandbombs.tumblr.com/), and [Golan Levin's students](http://cmuems.com/2018/60212f/deliverables/2-due-9-14/gif-loop-gallery/).
 
-## Assignment: Choose one or create your own.
+## Assignment:
+
+The idea for this week is to use trigonometric functions and/or oscillating motion in a code sketch. This is barely a constraint and you should feel free to design your own exercise or pick from below. Don't hestitate to sketch your idea out on paper first and document in a blog post.
+
+### Oscillation
 * Design a creature with oscillating parts (legs, wings, antennae, etc.)  Consider tying the speed of oscillation to the speed of the creature's linear motion.  Can you make it appear that the creature's internal mechanics (oscillation) drive its locomotion? [Example solution](https://editor.p5js.org/natureofcode/sketches/Sk2k_J5IM).
+
+### Polar Coordinate Designs
 * Experiment with [polar rose patterns](http://en.wikipedia.org/wiki/Rose_%28mathematics%29), [video tutorial + code](https://thecodingtrain.com/CodingChallenges/055-roses.html)
+* Visualize patterns along the contours 
+* Use parametric equations to design a shape, like [heart GIF](https://twitter.com/shiffman/status/1095764239665512453).
+
+### The Fourier Transform and Epicycles
+* (coming soon)
+
+### Angles and Forces
 * Create a simulation where objects are shot out of a cannon.  Each object should experience a sudden force when shot (just once) as well as gravity (always present). Add rotation to the object to model its spin as its shot from the cannon. How realistic can you make it look? [example solution](https://editor.p5js.org/natureofcode/sketches/H1E3qk5Lz)
 * Create a simulation of a vehicle that you can drive around the screen using the arrow keys: left arrow accelerates the car to the left, right to the right. The car should point in the direction it is currently moving.
 * Simulate the spaceship in the game Asteroids.   In case you aren't familiar with Asteroids, here is a brief description. A spaceship (represented as a triangle) floats in two dimensional space.   The left arrow keys turns the spaceship counter-clockwise, the right clock-wise.  The space bar applies a “thrust“ force in the direction the spaceship is pointing. [example solution](https://github.com/CodingTrain/website/blob/master/CodingChallenges/CC_046_Asteroids/P5/ship.js).
-* String together a series of pendulums so that the endpoint of one is the origin point of another.
 * Use trigonometry to model a box sliding down an incline with friction.  Note that the magnitude of the friction force is equal to the normal force. 
+
+
+### Pendulums and Springs
+* String together a series of pendulums so that the endpoint of one is the origin point of another.
 * Using the Spring example as a basis, create a system of multiple bobs and spring connections.  How would you have a Bob connected to a Bob with no fixed anchor? ([Sample Answer 1](http://editor.p5js.org/natureofcode/sketches/ryzhT15UG), [Sample Answer 2](http://editor.p5js.org/natureofcode/sketches/rk80Rk9IG))
 * Apply other forces (liquid drag, wind) to the spring or pendulum simulations.
 * Visualize a double pendulum! [video + code](https://thecodingtrain.com/CodingChallenges/093-double-pendulum.html)
