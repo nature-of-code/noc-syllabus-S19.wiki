@@ -12,12 +12,11 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 * Design a creature with oscillating parts (legs, wings, antennae, etc.)  Consider tying the speed of oscillation to the speed of the creature's linear motion.  Can you make it appear that the creature's internal mechanics (oscillation) drive its locomotion? [Example solution](https://editor.p5js.org/natureofcode/sketches/Sk2k_J5IM).
 
 ### Polar Coordinate Designs
-* Experiment with [polar rose patterns](http://en.wikipedia.org/wiki/Rose_%28mathematics%29), [video tutorial + code](https://thecodingtrain.com/CodingChallenges/055-roses.html)
-* Visualize patterns along the contours 
-* Use parametric equations to design a shape, like [heart GIF](https://twitter.com/shiffman/status/1095764239665512453).
+* You can use polar coordinates a variety of patterns derived from the points along the contours of a circle. Visualize your own pattern. Feel free to [start from any of these examples](https://github.com/nature-of-code/noc-syllabus-S19/blob/master/week03-oscillation/README.md#polar-coordinates).
+* You might also google "parametric equations" to find one not in the examples above like this [heart GIF](https://twitter.com/shiffman/status/1095764239665512453).
 
 ### The Fourier Transform and Epicycles
-* (coming soon)
+* [A fourier transform](https://github.com/nature-of-code/noc-syllabus-S19/tree/master/week03-oscillation#fourier-transforms) decomposes a "signal" into a series of wave patterns. Try applying the fourier transform to your own data and visualize the wave patterns.
 
 ### Angles and Forces
 * Create a simulation where objects are shot out of a cannon.  Each object should experience a sudden force when shot (just once) as well as gravity (always present). Add rotation to the object to model its spin as its shot from the cannon. How realistic can you make it look? [example solution](https://editor.p5js.org/natureofcode/sketches/H1E3qk5Lz)
