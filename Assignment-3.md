@@ -2,7 +2,7 @@ For all of the ideas below, consider making a GIF "loop" of your sketch. In othe
 
 ![Looping GiF](https://github.com/golanlevin/LoopTemplates/raw/master/nickname_processing_loop.gif)
 
-For more inspiration, check out [beesandbombs](https://beesandbombs.tumblr.com/).
+For more inspiration, check out the work of [Saskia Freeke](http://sasj.tumblr.com/) and [beesandbombs](https://beesandbombs.tumblr.com/).
 
 ## Assignment: Choose one or create your own.
 * Design a creature with oscillating parts (legs, wings, antennae, etc.)  Consider tying the speed of oscillation to the speed of the creature's linear motion.  Can you make it appear that the creature's internal mechanics (oscillation) drive its locomotion? [Example solution](https://editor.p5js.org/natureofcode/sketches/Sk2k_J5IM).
