@@ -48,3 +48,4 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 
 ### Post your work
 * Name -- [blog](blog url), [code](code url)
+* Eva Philips -- [blog](https://www.evaphilips.com/nature-of-code/2019/2/15/week-3-oscillations-amp-rotation), [code](https://github.com/evapphilips/NatureOfCode/tree/master/week3)
