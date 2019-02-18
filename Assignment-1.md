@@ -45,3 +45,4 @@ Another way of thinking about the assignment is to apply the rules of motion to 
 * Casey Conchinha -- [blog](https://wp.nyu.edu/cconch/2019/02/05/noc-week-1-random-walk/) | [code](https://github.com/kcconch/Nature-of-Code/tree/master/chp0-intro-01-randomwalk-traditional)
 * Itay -- [github](https://github.com/itayniv/leaves-random-walk) | [live-demo](https://leaves-random-walk.herokuapp.com/)
 * Sachiko Nakajima -- [blog](http://sachikon.hosting.nyu.edu/itp/nature-of-code/class1-random/) | [code](https://editor.p5js.org/Sachiko-Nakajima/sketches/3VEjCAxGl) | [another code](https://editor.p5js.org/Sachiko-Nakajima/sketches/91W1-yRTU)
+* Tushar -- [blog](https://wp.nyu.edu/tushargoyal/2019/02/15/w1-random-walker/) | [sketch](https://editor.p5js.org/asd0999/sketches/P3apeFEwF)
