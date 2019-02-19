@@ -48,6 +48,7 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 
 ### Post your work
 * Name -- [blog](blog url), [code](code url)
+* Rui An -- [blog](https://wp.nyu.edu/ra2901/2019/02/19/week3-i-failed/), [code](https://github.com/frankshammer42/frankshammer42.github.io)
 * Eva Philips -- [blog](https://www.evaphilips.com/nature-of-code/2019/2/15/week-3-oscillations-amp-rotation), [code](https://github.com/evapphilips/NatureOfCode/tree/master/week3)
 * Jasper Wang -- [blog](https://medium.com/rui-wang/week-3-oscillation-38558e83a00d), [code](https://editor.p5js.org/SORYONE/sketches/ouG8Cp6zK)
 * Tushar -- [blog](https://wp.nyu.edu/tushargoyal/2019/02/19/w3-oscillations/) | [sketch](https://editor.p5js.org/asd0999/sketches/6Chq_qe6_)
