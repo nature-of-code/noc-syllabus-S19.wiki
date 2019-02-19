@@ -57,3 +57,4 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 * Aaron -- [blog](https://aaronilai58052134.wordpress.com/2019/02/19/noc-week-3-trigonometry/), [code](https://editor.p5js.org/aaronilai/full/s2zp0lES8)
 * Billy B -- [blog](https://billybennett.tv/itp/), [code](https://billybennett.tv/nature-of-code)
 * Keunjung Bae -- [blog](http://www.keunjungbae.com/2019/02/19/week-03-trigonometry-and-oscillation/), [code](https://editor.p5js.org/katebae/sketches/kWDhVYUGB)
+* Xiaotong -- [blog](http://xiaotong.hosting.nyu.edu/the-nature-of-code/noc-week3-attractors/), [code](https://github.com/xiaotongMaxm/NatureofCode)
