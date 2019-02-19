@@ -46,3 +46,4 @@ Another way of thinking about the assignment is to apply the rules of motion to 
 * Itay -- [github](https://github.com/itayniv/leaves-random-walk) | [live-demo](https://leaves-random-walk.herokuapp.com/)
 * Sachiko Nakajima -- [blog](http://sachikon.hosting.nyu.edu/itp/nature-of-code/class1-random/) | [code](https://editor.p5js.org/Sachiko-Nakajima/sketches/3VEjCAxGl) | [another code](https://editor.p5js.org/Sachiko-Nakajima/sketches/91W1-yRTU)
 * Tushar -- [blog](https://wp.nyu.edu/tushargoyal/2019/02/15/w1-random-walker/) | [sketch](https://editor.p5js.org/asd0999/sketches/P3apeFEwF)
+*Julia -- [blog](https://juliarichdotcom.tumblr.com/post/182922383527/nature-of-code-the-semirandom-walk) | [code](https://editor.p5js.org/juliarichdotcom/sketches/cfGDWMZvk)
