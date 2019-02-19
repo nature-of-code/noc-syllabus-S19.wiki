@@ -62,3 +62,4 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 * Ayal [sketch](https://editor.p5js.org/Ayal1987/full/BygubsWZm), [code](https://editor.p5js.org/Ayal1987/sketches/BygubsWZm)
 * Sachiko [blog](http://sachikon.hosting.nyu.edu/itp/nature-of-code/class3-2/), [code](https://editor.p5js.org/Sachiko-Nakajima/sketches/M1eG0o3AG)
 * Joey Lee [blog](https://sketchdujour.github.io/003-repulsion-letter/), [code](https://github.com/sketchdujour/003-repulsion-letter/tree/master)
+* Lillian -- [blog](https://wp.nyu.edu/lillianritchie/2019/02/18/nature-of-code-week-3-oscillation/),[sketch](https://lillianritchie.github.io/nature-of-code/wigglyBob/),[code](https://github.com/lillianritchie/nature-of-code/tree/gh-pages/wigglyBob)
