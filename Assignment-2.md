@@ -45,3 +45,4 @@
 * Eva Philips -- [blog](https://www.evaphilips.com/nature-of-code/2019/2/7/week-2-vectors-amp-forces), [code](https://github.com/evapphilips/NatureOfCode/tree/master/week2)
 * Joey Lee -- [blog](https://github.com/sketchdujour/002-letterform-attractors), [visual](https://sketchdujour.github.io/002-letterform-attractors/)
 * Tushar -- [blog](https://wp.nyu.edu/tushargoyal/2019/02/15/w2-random-walker-ii/) | [sketch](https://editor.p5js.org/asd0999/sketches/kXGNKu_FL)
+* Lillian -- [blog](https://wp.nyu.edu/lillianritchie/2019/02/18/nature-of-code-week-2-vectors-and-forces/), [sketch](https://lillianritchie.github.io/nature-of-code/bouncyBob/), [code](https://github.com/lillianritchie/nature-of-code/tree/gh-pages/bouncyBob)
