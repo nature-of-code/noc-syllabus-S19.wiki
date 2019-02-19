@@ -60,3 +60,4 @@ The idea for this week is to use trigonometric functions and/or oscillating moti
 * Xiaotong -- [blog](http://xiaotong.hosting.nyu.edu/the-nature-of-code/noc-week3-attractors/), [code](https://github.com/xiaotongMaxm/NatureofCode)
 * Casey C -- [blog](https://wp.nyu.edu/cconch/2019/02/19/noc-3-oscillation/), [code](https://github.com/kcconch/Nature-of-Code/tree/master/week_3_oscillation/src)
 * Ayal [sketch](https://editor.p5js.org/Ayal1987/full/BygubsWZm)
+* Sachiko [blog](http://sachikon.hosting.nyu.edu/itp/nature-of-code/class3-2/), [code](https://editor.p5js.org/Sachiko-Nakajima/sketches/M1eG0o3AG)
