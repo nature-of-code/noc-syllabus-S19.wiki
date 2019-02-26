@@ -27,3 +27,4 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Aaron -- [blog](https://aaronilai58052134.wordpress.com/2019/02/26/nature-of-code-week-4/), [code](https://editor.p5js.org/aaronilai/full/FqtdFV3DQ)
 * Tushar -- [blog](https://wp.nyu.edu/tushargoyal/2019/02/26/w4-particle-system/) | [sketch](https://editor.p5js.org/asd0999/sketches/0arO3pd-b)
 * Casey -- [blog](https://wp.nyu.edu/cconch/2019/02/26/noc-4-particle-systems/) | [sketch](https://github.com/kcconch/Nature-of-Code/tree/master/week_4_particles/src)
+* Assel -- [blog + code](https://github.com/xoxoaseka/snow-particles)
