@@ -23,3 +23,4 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Sachiko -- [blog](http://sachikon.hosting.nyu.edu/itp/nature-of-code/class4_particles/), [code](https://editor.p5js.org/Sachiko-Nakajima/sketches/FLtikUsg6)
 * Lillian -- [blog](https://wp.nyu.edu/lillianritchie/2019/02/26/nature-of-code-week-4-particle-systems/),[code](https://github.com/lillianritchie/nature-of-code/tree/gh-pages/fireworks),[live sketch](https://lillianritchie.github.io/nature-of-code/fireworks/)
 * Jasper Wang -- [blog](https://medium.com/rui-wang/week-4-particles-c40a7b8c79e1), [code](code url)
+* Yunze -- [blog](http://wp.nyu.edu/yunze/2019/02/26/nature-of-code-4-particle-system/), [code](https://editor.p5js.org/Yunze/sketches/ZZVcMmvwA)
