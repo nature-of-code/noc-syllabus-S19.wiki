@@ -80,6 +80,7 @@
 * [6.7: Group behavior: Separation](http://editor.p5js.org/natureofcode/sketches/Hk67wnQOg)
 * [6.8: Combining steering behaviors: Seek and separate](http://editor.p5js.org/natureofcode/sketches/Byr_DhXul)
 * [6.9: Flocking](http://editor.p5js.org/natureofcode/sketches/BJ12w2mOx)
+* [Exercise 6.13: Crowd Path Following](https://editor.p5js.org/natureofcode/sketches/2LcY8Hs-n)
 
 ## Chapter 7: Cellular Automata
 * [7.1: Wolfram elementary cellular automata](http://editor.p5js.org/natureofcode/sketches/B1D76hQug)
