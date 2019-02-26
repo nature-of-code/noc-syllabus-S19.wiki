@@ -21,3 +21,4 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Name -- [blog](blog url), [code](code url)
 * Eva -- [blog](https://www.evaphilips.com/nature-of-code/2019/2/22/week-3-systems-and-inheritance), [code](https://github.com/evapphilips/NatureOfCode/tree/master/week4)
 * Sachiko -- [blog](http://sachikon.hosting.nyu.edu/itp/nature-of-code/class4_particles/), [code](https://editor.p5js.org/Sachiko-Nakajima/sketches/FLtikUsg6)
+* Lillian -- [blog](https://wp.nyu.edu/lillianritchie/2019/02/26/nature-of-code-week-4-particle-systems/),[code](https://github.com/lillianritchie/nature-of-code/tree/gh-pages/fireworks),[live sketch](https://lillianritchie.github.io/nature-of-code/fireworks/)
