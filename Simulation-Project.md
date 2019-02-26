@@ -1,3 +1,5 @@
+## Due Tuesday, March 12
+
 Now is the time to take the concepts and apply them to a project idea. This "mid-semester exercise" can be anything that builds off of or is inspired by the concepts we've covered this first half of the semester (motion and physics). It does not need to be a "fully realized thing" -- it can be a visual experiment in progress or a piece of a larger project you are building for another context (thesis, another class, etc.). You should also feel free to think non-traditionally, i.e. your project need not be a Processing or p5.js sketch.
 
 Here are some ideas for projects / technical exercises if you are feeling stuck:
