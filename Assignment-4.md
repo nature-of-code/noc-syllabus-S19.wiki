@@ -15,7 +15,7 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Add a question below!
 
 ### Questions
-* your question, your name
+* How to apply directional force on a ps and have only the facing particles react? Ayal 
 
 ### Post your work
 * Name -- [blog](blog url), [code](code url)
