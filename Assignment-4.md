@@ -25,3 +25,4 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Jasper Wang -- [blog](https://medium.com/rui-wang/week-4-particles-c40a7b8c79e1), [code](code url)
 * Yunze -- [blog](http://wp.nyu.edu/yunze/2019/02/26/nature-of-code-4-particle-system/), [code](https://editor.p5js.org/Yunze/sketches/ZZVcMmvwA)
 * Aaron -- [blog](https://aaronilai58052134.wordpress.com/2019/02/26/nature-of-code-week-4/), [code](https://editor.p5js.org/aaronilai/full/FqtdFV3DQ)
+* Tushar -- [blog](https://wp.nyu.edu/tushargoyal/2019/02/26/w4-particle-system/) | [sketch](https://editor.p5js.org/asd0999/sketches/0arO3pd-b)
