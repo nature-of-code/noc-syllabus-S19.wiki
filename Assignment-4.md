@@ -29,3 +29,4 @@ It is totally reasonable to simply refactor an assignment from previous weeks wi
 * Casey -- [blog](https://wp.nyu.edu/cconch/2019/02/26/noc-4-particle-systems/) | [sketch](https://github.com/kcconch/Nature-of-Code/tree/master/week_4_particles/src)
 * Assel -- [blog + code](https://github.com/xoxoaseka/snow-particles)
 * Xiaotong -- [blog](http://xiaotong.hosting.nyu.edu/the-nature-of-code/noc-week4-particle-systems/) | [code](https://github.com/xiaotongMaxm/NatureofCode/tree/master/FallingParticles)
+* Ayal - [code](https://editor.p5js.org/Ayal1987/sketches/VEFqcozAL)
