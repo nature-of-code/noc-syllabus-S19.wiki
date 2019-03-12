@@ -20,13 +20,17 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Everyone will present in class, plan to show your work in ~5 minutes.
 
 ### Post your work
-* Name -- [project name](project url) 
-* Eva Philips -- [Attractor Simulation Experiments](https://www.evaphilips.com/nature-of-code/2019/3/8/week-5amp6-simulation-experiments)
 * Aaron Moreno -- [Fluid Webcam!](https://editor.p5js.org/aaronilai/full/cJywsjeKQ) 
-* Lillian Ritchie -- [Moth vs. Lamp](https://lillianritchie.github.io/nature-of-code/moth/), [code](https://github.com/lillianritchie/nature-of-code/tree/gh-pages/moth), [blog](https://wp.nyu.edu/lillianritchie/2019/03/12/nature-of-code-simulation-project/)
-* Tushar -- [firefly glow](https://editor.p5js.org/asd0999/full/3C6ZSUs5M) (click on screen to resume AudioContext)
-* Yunze -- [Drawing With Radius]( http://wp.nyu.edu/yunze/2019/03/12/nature-of-code-midterm/) 
-* Sachiko -- [Heart Star (at Kids' Park)](http://sachikon.hosting.nyu.edu/itp/nature-of-code/simulation-heart-star/), [code](https://editor.p5js.org/Sachiko-Nakajima/sketches/qHkt9niWl)
+* Ayal -- [Sketch](https://editor.p5js.org/Ayal1987/sketches/tiqeBREYQ)* Julia
 * Casey -- [Webcam Flowfield](https://wp.nyu.edu/cconch/2019/03/12/noc-6-webcam-flowfield/), [code](https://flow-field.glitch.me/)
+* Yunze -- [Drawing With Radius]( http://wp.nyu.edu/yunze/2019/03/12/nature-of-code-midterm/) 
+* Tushar -- [firefly glow](https://editor.p5js.org/asd0999/full/3C6ZSUs5M) (click on screen to resume AudioContext)
+* Sachiko -- [Heart Star (at Kids' Park)](http://sachikon.hosting.nyu.edu/itp/nature-of-code/simulation-heart-star/), [code](https://editor.p5js.org/Sachiko-Nakajima/sketches/qHkt9niWl)
+* Eva Philips -- [Attractor Simulation Experiments](https://www.evaphilips.com/nature-of-code/2019/3/8/week-5amp6-simulation-experiments)
+* Jasper --
+* Assel --
+* Lillian Ritchie -- [Moth vs. Lamp](https://lillianritchie.github.io/nature-of-code/moth/), [code](https://github.com/lillianritchie/nature-of-code/tree/gh-pages/moth), [blog](https://wp.nyu.edu/lillianritchie/2019/03/12/nature-of-code-simulation-project/)
 * Xiaotong -- [Sound of cosmos?](http://xiaotong.hosting.nyu.edu/the-nature-of-code/noc-week6-midterm-project/)
-* Ayal -- [Sketch](https://editor.p5js.org/Ayal1987/sketches/tiqeBREYQ)
+* Rui --
+* Keunjung --
+* Billy --
