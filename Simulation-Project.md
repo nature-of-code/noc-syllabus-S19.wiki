@@ -21,7 +21,8 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 
 ### Post your work
 * Aaron Moreno -- [Fluid Webcam!](https://editor.p5js.org/aaronilai/full/cJywsjeKQ) 
-* Ayal -- [Sketch](https://editor.p5js.org/Ayal1987/sketches/tiqeBREYQ)* Julia
+* Ayal -- [Sketch](https://editor.p5js.org/Ayal1987/sketches/tiqeBREYQ)
+* Julia -- 
 * Casey -- [Webcam Flowfield](https://wp.nyu.edu/cconch/2019/03/12/noc-6-webcam-flowfield/), [code](https://flow-field.glitch.me/)
 * Yunze -- [Drawing With Radius]( http://wp.nyu.edu/yunze/2019/03/12/nature-of-code-midterm/) 
 * Tushar -- [firefly glow](https://editor.p5js.org/asd0999/full/3C6ZSUs5M) (click on screen to resume AudioContext)
