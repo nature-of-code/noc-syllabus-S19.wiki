@@ -25,4 +25,4 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Aaron Moreno -- [Fluid Webcam!](https://editor.p5js.org/aaronilai/full/cJywsjeKQ) 
 * Lillian Ritchie -- [Moth vs. Lamp](https://lillianritchie.github.io/nature-of-code/moth/), [code](https://github.com/lillianritchie/nature-of-code/tree/gh-pages/moth), [blog](https://wp.nyu.edu/lillianritchie/2019/03/12/nature-of-code-simulation-project/)
 * Tushar -- [firefly glow](https://editor.p5js.org/asd0999/full/3C6ZSUs5M) (click on screen to resume AudioContext)
-* Yunze -- [Drawing With Raius]( http://wp.nyu.edu/yunze/2019/03/12/nature-of-code-midterm/) 
+* Yunze -- [Drawing With Radius]( http://wp.nyu.edu/yunze/2019/03/12/nature-of-code-midterm/) 
