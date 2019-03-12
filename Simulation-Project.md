@@ -26,3 +26,4 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Lillian Ritchie -- [Moth vs. Lamp](https://lillianritchie.github.io/nature-of-code/moth/), [code](https://github.com/lillianritchie/nature-of-code/tree/gh-pages/moth), [blog](https://wp.nyu.edu/lillianritchie/2019/03/12/nature-of-code-simulation-project/)
 * Tushar -- [firefly glow](https://editor.p5js.org/asd0999/full/3C6ZSUs5M) (click on screen to resume AudioContext)
 * Yunze -- [Drawing With Radius]( http://wp.nyu.edu/yunze/2019/03/12/nature-of-code-midterm/) 
+* Sachiko -- [Heart Star (at Kids' Park)](http://sachikon.hosting.nyu.edu/itp/nature-of-code/simulation-heart-star/), [code](https://editor.p5js.org/Sachiko-Nakajima/sketches/qHkt9niWl)
