@@ -28,7 +28,7 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Tushar -- [firefly glow](https://editor.p5js.org/asd0999/full/3C6ZSUs5M) (click on screen to resume AudioContext)
 * Sachiko -- [Heart Star (at Kids' Park)](http://sachikon.hosting.nyu.edu/itp/nature-of-code/simulation-heart-star/), [code](https://editor.p5js.org/Sachiko-Nakajima/sketches/qHkt9niWl)
 * Eva Philips -- [Attractor Simulation Experiments](https://www.evaphilips.com/nature-of-code/2019/3/8/week-5amp6-simulation-experiments)
-* Jasper -- [Blog](https://medium.com/rui-wang/earth-warm-simulation-ccdd8b317f12) [View](https://frankshammer42.github.io/Earthworm/)
+* Jasper -- [Blog](https://medium.com/rui-wang/earth-warm-simulation-ccdd8b317f12) [About Earthworms](https://frankshammer42.github.io/Earthworm/)
 * Assel --
 * Lillian Ritchie -- [Moth vs. Lamp](https://lillianritchie.github.io/nature-of-code/moth/), [code](https://github.com/lillianritchie/nature-of-code/tree/gh-pages/moth), [blog](https://wp.nyu.edu/lillianritchie/2019/03/12/nature-of-code-simulation-project/)
 * Xiaotong -- [Sound of cosmos?](http://xiaotong.hosting.nyu.edu/the-nature-of-code/noc-week6-midterm-project/)
