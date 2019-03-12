@@ -22,3 +22,4 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 ### Post your work
 * Name -- [project name](project url) 
 * Eva Philips -- [Attractor Simulation Experiments](https://www.evaphilips.com/nature-of-code/2019/3/8/week-5amp6-simulation-experiments)
+* Aaron Moreno -- [Fluid Webcam!](https://editor.p5js.org/aaronilai/full/cJywsjeKQ) 
