@@ -27,3 +27,4 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Tushar -- [firefly glow](https://editor.p5js.org/asd0999/full/3C6ZSUs5M) (click on screen to resume AudioContext)
 * Yunze -- [Drawing With Radius]( http://wp.nyu.edu/yunze/2019/03/12/nature-of-code-midterm/) 
 * Sachiko -- [Heart Star (at Kids' Park)](http://sachikon.hosting.nyu.edu/itp/nature-of-code/simulation-heart-star/), [code](https://editor.p5js.org/Sachiko-Nakajima/sketches/qHkt9niWl)
+* Casey -- [Webcam Flowfield](https://wp.nyu.edu/cconch/2019/03/12/noc-6-webcam-flowfield/), [code](https://flow-field.glitch.me/)
