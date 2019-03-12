@@ -23,3 +23,4 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Name -- [project name](project url) 
 * Eva Philips -- [Attractor Simulation Experiments](https://www.evaphilips.com/nature-of-code/2019/3/8/week-5amp6-simulation-experiments)
 * Aaron Moreno -- [Fluid Webcam!](https://editor.p5js.org/aaronilai/full/cJywsjeKQ) 
+* Lillian Ritchie -- [Moth vs. Lamp](https://lillianritchie.github.io/nature-of-code/moth/), [code](https://github.com/lillianritchie/nature-of-code/tree/gh-pages/moth), [blog](https://wp.nyu.edu/lillianritchie/2019/03/12/nature-of-code-simulation-project/)
