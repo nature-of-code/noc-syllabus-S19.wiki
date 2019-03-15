@@ -25,7 +25,7 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Julia -- [blog](https://juliarichdotcom.tumblr.com/post/183404899742/midterm)
 * Casey -- [Webcam Flowfield](https://wp.nyu.edu/cconch/2019/03/12/noc-6-webcam-flowfield/), [code](https://flow-field.glitch.me/)
 * Yunze -- [Drawing With Radius]( http://wp.nyu.edu/yunze/2019/03/12/nature-of-code-midterm/) 
-* Tushar -- [firefly glow](https://editor.p5js.org/asd0999/full/3C6ZSUs5M) (click on screen to resume AudioContext)
+* Tushar -- [blog](https://wp.nyu.edu/tushargoyal/2019/03/15/w5-simulation-project/) | [sketch](https://editor.p5js.org/asd0999/full/3C6ZSUs5M) (click on screen to resume AudioContext)
 * Sachiko -- [Heart Star (at Kids' Park)](http://sachikon.hosting.nyu.edu/itp/nature-of-code/simulation-heart-star/), [code](https://editor.p5js.org/Sachiko-Nakajima/sketches/qHkt9niWl)
 * Eva Philips -- [Attractor Simulation Experiments](https://www.evaphilips.com/nature-of-code/2019/3/8/week-5amp6-simulation-experiments)
 * Jasper -- [Blog](https://medium.com/rui-wang/earth-warm-simulation-ccdd8b317f12) [About Earthworms](https://frankshammer42.github.io/Earthworm/)
