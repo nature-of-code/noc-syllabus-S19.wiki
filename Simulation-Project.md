@@ -33,5 +33,5 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Lillian Ritchie -- [Moth vs. Lamp](https://lillianritchie.github.io/nature-of-code/moth/), [code](https://github.com/lillianritchie/nature-of-code/tree/gh-pages/moth), [blog](https://wp.nyu.edu/lillianritchie/2019/03/12/nature-of-code-simulation-project/)
 * Xiaotong -- [Sound of cosmos?](http://xiaotong.hosting.nyu.edu/the-nature-of-code/noc-week6-midterm-project/)
 * Rui --[Blog](https://medium.com/rui-wang/earth-warm-simulation-ccdd8b317f12) [About Earthworms](https://frankshammer42.github.io/Earthworm/)
-* Keunjung -- [Pixel shatter & Flocking 3d](http://www.keunjungbae.com/2019/03/12/week-06-pixel-shatter-flocking-3d/)
+* Keunjung -- [Pixel shatter](http://www.keunjungbae.com/2019/03/12/week-06-pixel-shatter-flocking-3d/)
 * Billy --
