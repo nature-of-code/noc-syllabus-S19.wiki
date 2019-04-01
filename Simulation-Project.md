@@ -34,4 +34,4 @@ Here are some ideas for projects / technical exercises if you are feeling stuck:
 * Xiaotong -- [Sound of cosmos?](http://xiaotong.hosting.nyu.edu/the-nature-of-code/noc-week6-midterm-project/)
 * Rui --[Blog](https://medium.com/rui-wang/earth-warm-simulation-ccdd8b317f12) [About Earthworms](https://frankshammer42.github.io/Earthworm/)
 * Keunjung -- [Pixel shatter](http://www.keunjungbae.com/2019/03/12/week-06-pixel-shatter-flocking-3d/)
-* Billy --
+* Billy -- [Disappearing Attractor - Love and Ghosting](https://billybennett.tv/nature-of-code)
