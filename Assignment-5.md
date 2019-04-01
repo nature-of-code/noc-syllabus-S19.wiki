@@ -35,3 +35,4 @@ Create your own simulation with a genetic algorithm. This is probably too ambiti
 
 ### Post your work
 * Name -- [blog](blog url), [code](code url)
+* Eva Philips -- [blog](https://www.evaphilips.com/nature-of-code/2019/3/27/week-8-genetic-algorithm), [code](https://github.com/evapphilips/NatureOfCode/tree/master/week8)
