@@ -40,4 +40,4 @@ Create your own simulation with a genetic algorithm. This is probably too ambiti
 * Assel -- [blog](https://github.com/xoxoaseka/evolutionary-agents)
 * Tushar -- [blog](https://github.com/asd0999/nature-of-code-assignments/wiki/Genetic-Algorithm)
 * Casey -- [blog](https://wp.nyu.edu/cconch/2019/04/02/noc-08-butterfly-generator/), [code](https://butterfly-selector.glitch.me/)
-* Jasper -- [blog](* Name -- [blog](blog url), [code](code url -- if applicable!))
+* Jasper -- [blog](https://medium.com/rui-wang/week-8-best-posture-for-falling-1f93573d6ff9)
