@@ -41,3 +41,4 @@ Create your own simulation with a genetic algorithm. This is probably too ambiti
 * Tushar -- [blog](https://github.com/asd0999/nature-of-code-assignments/wiki/Genetic-Algorithm)
 * Casey -- [blog](https://wp.nyu.edu/cconch/2019/04/02/noc-08-butterfly-generator/), [code](https://butterfly-selector.glitch.me/)
 * Jasper -- [blog](https://medium.com/rui-wang/week-8-best-posture-for-falling-1f93573d6ff9)
+* Xiaotong -- [blog](http://xiaotong.hosting.nyu.edu/the-nature-of-code/noc-week8-genetic-algorithms/), [code](https://github.com/xiaotongMaxm/NatureofCode/tree/master/w8)
