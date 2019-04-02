@@ -37,3 +37,4 @@ Create your own simulation with a genetic algorithm. This is probably too ambiti
 * Name -- [blog](blog url), [code](code url -- if applicable!)
 * Eva Philips -- [blog](https://www.evaphilips.com/nature-of-code/2019/3/27/week-8-genetic-algorithm), [code](https://github.com/evapphilips/NatureOfCode/tree/master/week8)
 * Billy Bennett -- [blog](https://www.billybennett.tv/nature-of-code), [sketch](https://billythemusical.github.io/nature-of-code/Assignment_5-Genetic_Algorithms/), [code](https://github.com/billythemusical/nature-of-code/tree/master/Assignment_5-Genetic_Algorithms)
+* Assel -- [blog](https://github.com/xoxoaseka/evolutionary-agents)
