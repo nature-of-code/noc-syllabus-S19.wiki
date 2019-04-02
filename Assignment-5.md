@@ -39,3 +39,4 @@ Create your own simulation with a genetic algorithm. This is probably too ambiti
 * Billy Bennett -- [blog](https://www.billybennett.tv/nature-of-code), [sketch](https://billythemusical.github.io/nature-of-code/Assignment_5-Genetic_Algorithms/), [code](https://github.com/billythemusical/nature-of-code/tree/master/Assignment_5-Genetic_Algorithms)
 * Assel -- [blog](https://github.com/xoxoaseka/evolutionary-agents)
 * Tushar -- [blog](https://github.com/asd0999/nature-of-code-assignments/wiki/Genetic-Algorithm)
+* Casey -- [blog](), [code](https://butterfly-generator.glitch.me/)
