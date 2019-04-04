@@ -2,11 +2,7 @@
 
 The purpose of the assignment this week is to explore the idea of neural networks and have a discussion about scenarios and possibilities at the start of class next week. You could choose one of the following three options (or design your own assignment!)
 
-### Option 1: Machine Learning Design Exercise
-
-Describe a problem and approach to "solving" it with Neural Network-based machine learning. [Here is a template](https://github.com/nature-of-code/noc-syllabus-S19/blob/master/week09-neural-network/ml_design.md) you can use. Document your idea in a blog post and link below.
-
-### Option 2: Train a Model with Teachable Machine
+### Option 1: Train a Model with Teachable Machine
 
 Walk through the tutorial and train your own image classifier with Google's [Teachable Machine](https://teachablemachine.withgoogle.com/). Write a short blog post evaluating the experience. Were you able to successfully train your own model? What questions about machine learning did this raise for you? What, if any, kinds of images "broke" the classifier and caused it to function in unexpected ways?
 
@@ -17,13 +13,13 @@ If you are feeling ambitious, you could also write the code for your own teachab
 * [Image "Regression" Transfer Learning example code](https://editor.p5js.org/ml5/sketches/B1Gntkrhm)
 * [KNN Teachable Machine "game" controller](https://editor.p5js.org/codingtrain/sketches/00soANlcK)
 
+### Option 2: Machine Learning Design Exercise
+
+Describe a problem and approach to "solving" it with Neural Network-based machine learning. [Here is a template](https://github.com/nature-of-code/noc-syllabus-S19/blob/master/week09-neural-network/ml_design.md) you can use. Document your idea in a blog post and link below.
+
 ### Option 3: Visualization
 
 * Taking inspiration from the [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw) series, can you visualize a neural network? (Even with just pretend data).  This [Network Animation](https://editor.p5js.org/natureofcode/sketches/J15UfN9GA) example from the Nature of Code book might help you get started. What other approaches from earlier this semester could be applied?
-
-### Directions
-* Document your work on the web and link to it below.  
-* Add any questions below.
 
 ### Questions
 * add any questions here
