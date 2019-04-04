@@ -4,7 +4,7 @@ The purpose of the assignment this week is to explore the idea of neural network
 
 ### Option 1: Machine Learning Design Exercise
 
-Describe a problem and approach to "solving" it with Neural Network-based machine learning. [Here is a template](https://github.com/nature-of-code/noc-syllabus-S19/blob/master/week08-genetic-algorithm/ml_design.md) you can use. Document your idea in a blog post and link below.
+Describe a problem and approach to "solving" it with Neural Network-based machine learning. [Here is a template](https://github.com/nature-of-code/noc-syllabus-S19/blob/master/week09-neural-network/ml_design.md) you can use. Document your idea in a blog post and link below.
 
 ### Option 2: Train a Model with Teachable Machine
 
