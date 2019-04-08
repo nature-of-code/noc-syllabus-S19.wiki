@@ -27,4 +27,4 @@ Describe a problem and approach to "solving" it with Neural Network-based machin
 ### Post your work
 * Name -- [blog](blog url), [code](code url -- if applicable!)
 * Eva Philips -- [blog](https://www.evaphilips.com/nature-of-code/2019/4/5/week-9-neural-networks), [code](https://github.com/evapphilips/MachineLearningForTheWeb/tree/master/week2/w2_teachableMachine), [example](https://evapphilips.github.io/MachineLearningForTheWeb/week2/w2_teachableMachine/)
-* Jasper Wang -- [blog](* Name -- [blog](blog url), [code](code url -- if applicable!))
+* Jasper Wang -- [blog](https://medium.com/rui-wang/machine-learning-dmx-lighting-30cd45a8dc22)
