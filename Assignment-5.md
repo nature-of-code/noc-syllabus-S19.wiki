@@ -44,4 +44,4 @@ Create your own simulation with a genetic algorithm. This is probably too ambiti
 * Xiaotong -- [blog](http://xiaotong.hosting.nyu.edu/the-nature-of-code/noc-week8-genetic-algorithms/), [code](https://github.com/xiaotongMaxm/NatureofCode/tree/master/w8)
 * Aaron -- [blog](https://aaronilai58052134.wordpress.com/2019/04/02/hypotethical-synth-replicator-using-a-g-a/)
 * Lillian -- [blog](https://wp.nyu.edu/lillianritchie/2019/04/02/nature-of-code-assignment-5-genetic-algorithm/), [code](https://github.com/lillianritchie/nature-of-code/tree/gh-pages/smartRocketsGas),[sketch](https://lillianritchie.github.io/nature-of-code/smartRocketsGas/)
-* Sachiko --[code](https://editor.p5js.org/Sachiko-Nakajima/sketches/78bgl5foj)
+* Sachiko --[blog](http://sachikon.hosting.nyu.edu/itp/nature-of-code/genetic-algorithms/), [code](https://editor.p5js.org/Sachiko-Nakajima/sketches/78bgl5foj)
