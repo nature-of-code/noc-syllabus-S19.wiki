@@ -29,5 +29,5 @@ Describe a problem and approach to "solving" it with Neural Network-based machin
 * Eva Philips -- [blog](https://www.evaphilips.com/nature-of-code/2019/4/5/week-9-neural-networks), [code](https://github.com/evapphilips/MachineLearningForTheWeb/tree/master/week2/w2_teachableMachine), [example](https://evapphilips.github.io/MachineLearningForTheWeb/week2/w2_teachableMachine/)
 * Jasper Wang -- [blog](https://medium.com/rui-wang/machine-learning-dmx-lighting-30cd45a8dc22)
 * Ayal -- [blog](http://www.ayalrosenberg.com/?p=910&preview=true)
-* Lillian Ritchie -- [emotional stability test](https://lillianritchie.github.io/nature-of-code/emotionalStability/)
+* Lillian Ritchie -- [emotional stability test](https://lillianritchie.github.io/nature-of-code/emotionalStability/)[blog](https://wp.nyu.edu/lillianritchie/2019/04/09/nature-of-code-assignment-6-neural-networks/)
 * Xiaotong -- [blog](http://xiaotong.hosting.nyu.edu/the-nature-of-code/noc-week9-neural-networks/), [code](https://github.com/XiaotongM/Nature-of-Code/tree/master/week9)
