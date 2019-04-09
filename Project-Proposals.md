@@ -1,5 +1,5 @@
 ## Final Project Proposals
-Your final project is a three week assignment to be completed in two stages (proposal and implementation). Proposals presentations will be next week (April 17). Final project presentations will be Tuesday, May 1.
+Your final project is a three week assignment to be completed in two stages (proposal and implementation). Proposals presentations will be the next two weeks (April 16 and 23). Final project presentations will be Tuesday, May 7.
 
 The final project should be a creative project that builds off of or is inspired by the concepts we've covered this semester. You should feel free to think non-traditionally, projects do not need to be screen-based and there is no requirement to use a particular aspect of JavaScript or programming.  
 
