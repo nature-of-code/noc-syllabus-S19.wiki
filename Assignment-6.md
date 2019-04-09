@@ -34,4 +34,4 @@ Describe a problem and approach to "solving" it with Neural Network-based machin
 * Billy B -- [blog](https://billybennett.tv/nature-of-code)
 * Yunze -- [blog](http://wp.nyu.edu/yunze/2019/04/09/neural-network/)
 * Julia -- [blog](https://juliarichdotcom.tumblr.com/post/184059665462/neural-networks)
- 
+* Casey -- [blog](https://wp.nyu.edu/cconch/2019/04/09/noc-9-train-a-model-with-teachable-machine/)
