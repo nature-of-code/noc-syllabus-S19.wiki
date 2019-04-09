@@ -32,3 +32,5 @@ Describe a problem and approach to "solving" it with Neural Network-based machin
 * Lillian Ritchie -- [emotional stability test](https://lillianritchie.github.io/nature-of-code/emotionalStability/)[blog](https://wp.nyu.edu/lillianritchie/2019/04/09/nature-of-code-assignment-6-neural-networks/)
 * Xiaotong -- [blog](http://xiaotong.hosting.nyu.edu/the-nature-of-code/noc-week9-neural-networks/), [code](https://github.com/XiaotongM/Nature-of-Code/tree/master/week9)
 * Billy B -- [blog](https://billybennett.tv/nature-of-code)
+* Yunze -- [blog](http://wp.nyu.edu/yunze/2019/04/09/neural-network/)
+ 
