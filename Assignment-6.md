@@ -37,3 +37,4 @@ Describe a problem and approach to "solving" it with Neural Network-based machin
 * Casey -- [blog](https://wp.nyu.edu/cconch/2019/04/09/noc-9-train-a-model-with-teachable-machine/)
 * Assel -- [blog](https://github.com/xoxoaseka/swarming/blob/master/ML%20Design%20Exercise.md)
 * Sachiko -- [blog](http://sachikon.hosting.nyu.edu/itp/nature-of-code/assignment06/), [code](https://editor.p5js.org/Sachiko-Nakajima/sketches/czsA0rHRI)
+* Aaron -- [Blog](https://aaronilai58052134.wordpress.com/2019/04/09/revisiting-margaret/)
