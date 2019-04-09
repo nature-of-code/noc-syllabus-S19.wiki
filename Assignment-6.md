@@ -33,4 +33,5 @@ Describe a problem and approach to "solving" it with Neural Network-based machin
 * Xiaotong -- [blog](http://xiaotong.hosting.nyu.edu/the-nature-of-code/noc-week9-neural-networks/), [code](https://github.com/XiaotongM/Nature-of-Code/tree/master/week9)
 * Billy B -- [blog](https://billybennett.tv/nature-of-code)
 * Yunze -- [blog](http://wp.nyu.edu/yunze/2019/04/09/neural-network/)
+* Julia -- [blog](https://juliarichdotcom.tumblr.com/post/184059665462/neural-networks)
  
