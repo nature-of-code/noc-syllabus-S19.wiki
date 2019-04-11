@@ -29,6 +29,21 @@ Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion
 
 #### April 16
 * Name -- [project name](blog post or presentation documentation) 
+* Eva -- 
+* Lillian -- 
+* Xiaotong --
+* Aaron --
+* Billy -- 
+* Jasper -- 
+* Rui -- 
+* Keunjung --
 
 #### April 23
 * Name -- [project name](blog post or presentation documentation) 
+* Tushar -- 
+* Yunze --
+* Casey --
+* Julia --
+* Sachiko --
+* Assel -- 
+* Ayal --
