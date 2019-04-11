@@ -36,6 +36,7 @@ Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 * Billy -- 
 * Jasper -- 
 * Rui -- 
+* Julia --
 * Keunjung --
 
 #### April 23
@@ -43,7 +44,6 @@ Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 * Tushar -- 
 * Yunze --
 * Casey --
-* Julia --
 * Sachiko --
 * Assel -- 
 * Ayal --
