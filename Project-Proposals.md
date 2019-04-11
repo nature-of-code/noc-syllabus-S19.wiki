@@ -1,14 +1,14 @@
 ## Final Project Proposals
-Your final project is a three week assignment to be completed in two stages (proposal and implementation). Proposals presentations will be the next two weeks (April 16 and 23). Final project presentations will be Tuesday, May 7.
+Your final project is a three week assignment to be completed in three stages (proposal, user testing, and implementation). Proposals presentations will be the next two weeks (April 16 and 23). User Testing April 30th. Final project presentations May 7.
 
-The final project should be a creative project that builds off of or is inspired by the concepts we've covered this semester. You should feel free to think non-traditionally, projects do not need to be screen-based and there is no requirement to use a particular aspect of JavaScript or programming.  
+The final project should be a creative project that builds off or is inspired by the concepts we've covered this semester. You should feel free to think non-traditionally, projects do not need to be screen-based and there is no requirement to use a particular aspect of JavaScript or programming.  
 
-Final projects can be collaborations with anyone in any class.  Final projects can be one part of a larger project integrated with a different class.  Just be transparent about what you are doing.
+Final projects can be collaborations with anyone in any class. Final projects can be one part of a larger project integrated with a different class. Just be transparent about what you are doing.
 
 Other notes:
 
-1. Keeping things simple and small in scope is a plus.  If your project idea is a big one, consider documenting the larger idea but implementing just a small piece of it.  
-2. Also think about making a final project for a small audience, even one single person like a family member or friend. . . or yourself.  This can be a good way to focus your idea and design process.  "Generalizing" the idea can come later (or maybe not at all.)
+1. Keeping things simple and small in scope is a plus. If your project idea is a big one, consider documenting the larger idea but implementing just a small piece of it.  
+2. Also think about making a final project for a small audience, even one single person like a family member or friend. . . or yourself.  This can be a good way to focus your idea and design process. "Generalizing" the idea can come later (or maybe not at all.)
 
 ### What you need to do now:
 
@@ -23,7 +23,7 @@ Put together final project proposal. It's up to you to best present your idea, b
    * **Collect questions for your classmates.**
       * What are you unsure of? Conceptually and technically. 
 
-Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.
+Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 
 ### Proposal Links
 
