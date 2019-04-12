@@ -29,7 +29,7 @@ Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 
 #### April 16
 * Name -- [project name](blog post or presentation documentation) 
-* Eva -- 
+* Eva -- [Automated Maze](https://www.evaphilips.com/nature-of-code/2019/4/12/week-10-final-project-proposal)
 * Lillian -- 
 * Xiaotong --
 * Aaron --
