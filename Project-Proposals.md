@@ -33,7 +33,7 @@ Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 * Lillian -- [Food Chain Game](https://wp.nyu.edu/lillianritchie/2019/04/16/nature-of-code-final-proposal-food-chain-game/)
 * Aaron --
 * Billy -- 
-* Jasper -- 
+* Jasper -- [Hue Light Control](https://medium.com/rui-wang/final-machine-learning-hue-control-1d5bc03ec2cc)
 * Rui -- 
 * Julia --
 * Keunjung --
