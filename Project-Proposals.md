@@ -35,7 +35,7 @@ Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 * Billy -- [Particle Aural & Visualizations](https://billybennett.tv/nature-of-code)
 * Jasper -- [Hue Light Control](https://medium.com/rui-wang/final-machine-learning-hue-control-1d5bc03ec2cc)
 * Rui -- [INSCRIPTION](https://wp.nyu.edu/ra2901/2019/04/16/week-10-final-project-proposal/)
-* Julia --[natural nature] (https://juliarichdotcom.tumblr.com/post/184228283902/final-presentation-proposal)
+* Julia --[natural nature](https://juliarichdotcom.tumblr.com/post/184228283902/final-presentation-proposal)
 
 #### April 23
 * Name -- [project name](blog post or presentation documentation) 
