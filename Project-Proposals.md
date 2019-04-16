@@ -31,7 +31,7 @@ Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 * Name -- [project name](blog post or presentation documentation) 
 * Eva -- [Automated Maze](https://www.evaphilips.com/nature-of-code/2019/4/12/week-10-final-project-proposal)
 * Lillian -- [Food Chain Game](https://wp.nyu.edu/lillianritchie/2019/04/16/nature-of-code-final-proposal-food-chain-game/)
-* Aaron -- [Genetic Algorithm Lyrics] (https://aaronilai58052134.wordpress.com/2019/04/16/genetic-algorithm-lyrics/)
+* Aaron -- [Genetic Algorithm Lyrics](https://aaronilai58052134.wordpress.com/2019/04/16/genetic-algorithm-lyrics/)
 * Billy -- 
 * Jasper -- [Hue Light Control](https://medium.com/rui-wang/final-machine-learning-hue-control-1d5bc03ec2cc)
 * Rui -- 
