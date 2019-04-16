@@ -36,11 +36,11 @@ Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 * Jasper -- [Hue Light Control](https://medium.com/rui-wang/final-machine-learning-hue-control-1d5bc03ec2cc)
 * Rui -- 
 * Julia --
-* Keunjung --
 
 #### April 23
 * Name -- [project name](blog post or presentation documentation) 
 * Xiaotong --
+* Keunjung --
 * Tushar -- 
 * Yunze --
 * Casey --
