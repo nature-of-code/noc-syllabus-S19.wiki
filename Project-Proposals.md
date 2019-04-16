@@ -34,7 +34,7 @@ Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 * Aaron -- [Genetic Algorithm Lyrics](https://aaronilai58052134.wordpress.com/2019/04/16/genetic-algorithm-lyrics/)
 * Billy -- 
 * Jasper -- [Hue Light Control](https://medium.com/rui-wang/final-machine-learning-hue-control-1d5bc03ec2cc)
-* Rui -- 
+* Rui -- [INSCRIPTION] (https://wp.nyu.edu/ra2901/2019/04/16/week-10-final-project-proposal/)
 * Julia --
 
 #### April 23
