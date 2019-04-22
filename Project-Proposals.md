@@ -44,6 +44,6 @@ Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 * Tushar -- 
 * Yunze --
 * Casey --
-* Sachiko --
+* Sachiko -- [the wise plates hitting the musical notes!](http://sachikon.hosting.nyu.edu/itp/nature-of-code/finalidea/)
 * Assel -- 
 * Ayal --
