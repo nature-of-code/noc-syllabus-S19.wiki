@@ -45,5 +45,5 @@ Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 * Yunze --  [Drawing with Line](http://wp.nyu.edu/yunze/2019/04/23/nature-of-code-f…project-proposal/)
 * Casey -- [Blog](https://wp.nyu.edu/cconch/2019/04/23/noc-final-prosposal/)
 * Sachiko -- [the wise plates hitting the musical notes!](http://sachikon.hosting.nyu.edu/itp/nature-of-code/finalidea/)
-* Assel -- 
+* Assel -- [Pedestrian Movement](https://github.com/xoxoaseka/swarming/blob/master/proposal.md)
 * Ayal -- [Blog](http://www.ayalrosenberg.com/2019/04/23/final-proposal/)
