@@ -46,4 +46,4 @@ Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 * Casey --
 * Sachiko -- [the wise plates hitting the musical notes!](http://sachikon.hosting.nyu.edu/itp/nature-of-code/finalidea/)
 * Assel -- 
-* Ayal --
+* Ayal -- [Blog](http://www.ayalrosenberg.com/2019/04/23/final-proposal/)
