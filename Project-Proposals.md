@@ -39,7 +39,7 @@ Plan to present your idea in ~5 minutes leaving about 5 minutes for discussion.
 
 #### April 23
 * Name -- [project name](blog post or presentation documentation) 
-* Xiaotong --
+* Xiaotong -- [Interactive abstract art generator](http://xiaotong.hosting.nyu.edu/the-nature-of-code/noc-week10-final-project-proposal/)
 * Keunjung --
 * Tushar -- 
 * Yunze --  [Drawing with Line](http://wp.nyu.edu/yunze/2019/04/23/nature-of-code-f…project-proposal/)
