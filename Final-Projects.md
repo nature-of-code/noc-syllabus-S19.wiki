@@ -28,7 +28,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Billy --
 * Sachiko --
 * Xiaotong --
-* Eva --
+* Eva -- [documentation](https://www.evaphilips.com/nature-of-code/2019/5/3/week-13-final-project)
 * Yunze --
 * Casey --
 * Tushar --
