@@ -32,7 +32,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Yunze --
 * Casey -- [slides](https://docs.google.com/presentation/d/1qwrjytrie01_PK77MslOCGDIO74i-wxiOR2sWnSuUmg/edit?usp=sharing)
 * Tushar -- [documentation](https://wp.nyu.edu/tushargoyal/2019/05/07/noc-final-learning-flappy-bird/)
-* Jasper --
+* Jasper -- [Boring Mirro](https://medium.com/rui-wang/boring-mirro-3533a866893b)
 * Rui --
 
 ## Use of Free and Open Source Code from Examples
