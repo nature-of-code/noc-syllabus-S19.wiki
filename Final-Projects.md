@@ -21,7 +21,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Name -- [documentation](documentation url)
 * Keunjung -- 
 * Lillian --
-* Julia --
+* Julia -- [link](https://juliarichdotcom.com/nature-of-code)
 * Assel --
 * Ayal --
 * Aaron --
