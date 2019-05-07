@@ -24,7 +24,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Julia -- [link](https://juliarichdotcom.com/nature-of-code)
 * Assel --
 * Ayal -- [blog](http://www.ayalrosenberg.com/2019/05/07/a-helicopter-that-needs-to-put-something-on-a-platform-and-theres-a-searchlight/)
-* Aaron --
+* Aaron -- [blog](https://docs.google.com/presentation/d/1u6NgD6gHsIMpoRsP1eHiUpa5VjjS4PsKwn70v_jyHes/edit?usp=sharing)
 * Billy --
 * Sachiko --
 * Xiaotong --
