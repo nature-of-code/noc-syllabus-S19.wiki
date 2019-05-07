@@ -31,7 +31,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Eva -- [documentation](https://www.evaphilips.com/nature-of-code/2019/5/3/week-13-final-project)
 * Yunze --
 * Casey --
-* Tushar --
+* Tushar -- [documentation](https://wp.nyu.edu/tushargoyal/2019/05/07/noc-final-learning-flappy-bird/)
 * Jasper --
 * Rui --
 
