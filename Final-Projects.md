@@ -20,7 +20,7 @@ It's up to you to figure out how to best document your project, here are some lo
 This is the arbitrary randomized order, please shuffle your names as you wish. If you are presenting outside of room 50, please indicate below.
 * Name -- [documentation](documentation url)
 * Keunjung -- [link](http://www.keunjungbae.com/2019/05/07/noc-final/)
-* Lillian --
+* Lillian -- [sketch](https://editor.p5js.org/lillianr/present/WYI4pPf2_)
 * Julia -- [link](https://juliarichdotcom.com/nature-of-code)
 * Assel --
 * Ayal -- [blog](http://www.ayalrosenberg.com/2019/05/07/a-helicopter-that-needs-to-put-something-on-a-platform-and-theres-a-searchlight/)
