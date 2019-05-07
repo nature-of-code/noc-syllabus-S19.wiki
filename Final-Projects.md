@@ -19,7 +19,7 @@ It's up to you to figure out how to best document your project, here are some lo
 ## Presentation Order / Final Project Documentation Links
 This is the arbitrary randomized order, please shuffle your names as you wish. If you are presenting outside of room 50, please indicate below.
 * Name -- [documentation](documentation url)
-* Keunjung -- 
+* Keunjung -- [link](http://www.keunjungbae.com/2019/05/07/noc-final/)
 * Lillian --
 * Julia -- [link](https://juliarichdotcom.com/nature-of-code)
 * Assel --
