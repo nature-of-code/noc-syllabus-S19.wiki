@@ -23,7 +23,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Lillian --
 * Julia -- [link](https://juliarichdotcom.com/nature-of-code)
 * Assel --
-* Ayal --
+* Ayal -- [blog](http://www.ayalrosenberg.com/2019/05/07/a-helicopter-that-needs-to-put-something-on-a-platform-and-theres-a-searchlight/)
 * Aaron --
 * Billy --
 * Sachiko --
