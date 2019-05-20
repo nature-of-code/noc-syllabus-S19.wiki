@@ -22,7 +22,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Keunjung -- [documentation](http://www.keunjungbae.com/2019/05/07/noc-final/)
 * Lillian -- [sketch](https://editor.p5js.org/lillianr/present/WYI4pPf2_), [blog documentation](https://wp.nyu.edu/lillianritchie/2019/05/13/nature-of-code-final-food-chain-game/)
 * Julia -- [link](https://juliarichdotcom.com/nature-of-code)
-* Assel --
+* Assel -- [slides](https://github.com/xoxoaseka/swarming/blob/master/presentation.pdf)
 * Ayal -- [blog](http://www.ayalrosenberg.com/2019/05/07/a-helicopter-that-needs-to-put-something-on-a-platform-and-theres-a-searchlight/)
 * Aaron -- [blog](https://docs.google.com/presentation/d/1u6NgD6gHsIMpoRsP1eHiUpa5VjjS4PsKwn70v_jyHes/edit?usp=sharing)
 * Billy --
