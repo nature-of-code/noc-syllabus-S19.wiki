@@ -25,7 +25,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Assel -- [slides](https://github.com/xoxoaseka/swarming/blob/master/presentation.pdf)
 * Ayal -- [blog](http://www.ayalrosenberg.com/2019/05/07/a-helicopter-that-needs-to-put-something-on-a-platform-and-theres-a-searchlight/)
 * Aaron -- [blog](https://docs.google.com/presentation/d/1u6NgD6gHsIMpoRsP1eHiUpa5VjjS4PsKwn70v_jyHes/edit?usp=sharing)
-* Billy --
+* Billy -- [A Hailu Mergia Fan & His Classical Instrument](https://billybennett.tv/nature-of-code)
 * Sachiko -- [blog](http://sachikon.hosting.nyu.edu/itp/nature-of-code/final-assignment-work1/), [final documentation](http://sachikon.hosting.nyu.edu/itp/nature-of-code/finals/)
 * Xiaotong -- [slides](https://docs.google.com/presentation/d/1IIK38ItkNmiq8bHNLy2pUmKOOFrqvO60x85J6wGwIGE/edit?usp=sharing) , [code](https://xiaotongm.github.io/Nature-of-Code/Final/InteractiveAbstractArt_web3/index.html)
 * Eva -- [documentation](https://www.evaphilips.com/nature-of-code/2019/5/3/week-13-final-project)
@@ -34,6 +34,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Tushar -- [documentation](https://wp.nyu.edu/tushargoyal/2019/05/07/noc-final-learning-flappy-bird/)
 * Jasper -- [Boring Mirro](https://medium.com/rui-wang/boring-mirro-3533a866893b)
 * Rui -- [slides](https://docs.google.com/presentation/d/112LiI9jLyoIw7S3oC-zdFG-hxpjL_cBtUE1WvWvs9ps/edit?usp=sharing), [demo](https://poetrycloudvis.netlify.com)
+
 
 ## Use of Free and Open Source Code from Examples
 
