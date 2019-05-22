@@ -29,7 +29,7 @@ This is the arbitrary randomized order, please shuffle your names as you wish. I
 * Sachiko -- [blog](http://sachikon.hosting.nyu.edu/itp/nature-of-code/final-assignment-work1/), [final documentation](http://sachikon.hosting.nyu.edu/itp/nature-of-code/finals/)
 * Xiaotong -- [slides](https://docs.google.com/presentation/d/1IIK38ItkNmiq8bHNLy2pUmKOOFrqvO60x85J6wGwIGE/edit?usp=sharing) , [code](https://xiaotongm.github.io/Nature-of-Code/Final/InteractiveAbstractArt_web3/index.html)
 * Eva -- [documentation](https://www.evaphilips.com/nature-of-code/2019/5/3/week-13-final-project)
-* Yunze --
+* Yunze -- [documentation](https://wp.nyu.edu/yunze/2019/05/07/into-the-masterpieces-nature-of-code-final/)
 * Casey -- [documentation](https://wp.nyu.edu/cconch/2019/05/11/iraq-war-web-archive-images/)
 * Tushar -- [documentation](https://wp.nyu.edu/tushargoyal/2019/05/07/noc-final-learning-flappy-bird/)
 * Jasper -- [Boring Mirro](https://medium.com/rui-wang/boring-mirro-3533a866893b)
